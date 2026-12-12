@@ -1,6 +1,6 @@
 cask "open-video-enhancer" do
-  version "1.8.0,14"
-  sha256 "e5cc73c8e01d5f94f4e244ba212229bf56edf83b0ac19f83027fa2edf3328893"
+  version "1.10.0,16"
+  sha256 "bea885f9126564031d4c7470bd586553da4b1d56bdfc1d7d17acc3357221bce0"
 
   url "https://github.com/spydon/open_video_enhancer/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Open-Video-Enhancer-#{version.csv.first}-macos.dmg",
       verified: "github.com/spydon/open_video_enhancer/"
