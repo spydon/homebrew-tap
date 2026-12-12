@@ -20,6 +20,7 @@ jobs:
         run: |
           mkdir -p "$(brew --repository)/Library/Taps/spydon"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/spydon/homebrew-tap"
+          brew trust spydon/tap
       - name: Check the style
         run: brew style spydon/tap
       - name: Audit

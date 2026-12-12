@@ -19,20 +19,13 @@ cask "open-video-enhancer" do
     end
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Open Video Enhancer.app"
   # The executable finds its bundle through the path it is started from, so
-  # the command is a small script that starts it inside the application.
-  shimscript = "#{staged_path}/open-video-enhancer.wrapper.sh"
-  binary shimscript, target: "open-video-enhancer"
-
-  preflight do
-    File.write shimscript, <<~EOS
-      #!/bin/sh
-      exec '#{appdir}/Open Video Enhancer.app/Contents/MacOS/open_video_enhancer' "$@"
-    EOS
-  end
+  # the command is a script that starts it inside the application.
+  command_wrapper "open-video-enhancer",
+                  executable: "#{appdir}/Open Video Enhancer.app/Contents/MacOS/open_video_enhancer"
 
   zap trash: [
     "~/Library/Application Support/Open Video Enhancer",
