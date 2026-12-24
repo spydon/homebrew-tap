@@ -1,6 +1,6 @@
 cask "open-video-enhancer" do
-  version "1.11.0,17"
-  sha256 "c5f3c77ad40971db02ed33cb9f5a81d7be0403026184987935c82c863be75b29"
+  version "1.12.0"
+  sha256 "23cb026b3940bb7c9e4d871d4e9d42258b514184a813cf61ac99bc6a582aa1f5"
 
   # Releases up to 1.11.0 have a build number in their tag, such as v1.11.0+17,
   # which the version holds after a comma. Later tags are plain, such as v1.12.0.
